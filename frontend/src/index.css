@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+  
+  body {
+    @apply bg-zinc-950 text-zinc-100;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-zinc-700 rounded-full;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-zinc-600;
+  }
+}
+
+@layer components {
+  .skill-chip {
+    @apply inline-flex items-center gap-1 px-2 py-0.5 rounded-md text-sm font-medium
+           bg-blue-950 text-blue-300 border border-blue-800/50;
+  }
+
+  .btn-primary {
+    @apply flex items-center gap-2 px-3 py-1.5 rounded-lg text-sm font-medium
+           bg-accent hover:bg-accent-hover text-white transition-colors;
+  }
+
+  .btn-ghost {
+    @apply flex items-center gap-2 px-3 py-1.5 rounded-lg text-sm font-medium
+           text-zinc-400 hover:text-zinc-100 hover:bg-zinc-800 transition-colors;
+  }
+
+  .panel {
+    @apply bg-zinc-900 border border-zinc-800 rounded-xl;
+  }
+}
+
+/* Code block styling inside markdown */
+.prose pre {
+  @apply bg-zinc-900 border border-zinc-800 rounded-lg p-4 overflow-x-auto;
+}
+
+.prose code {
+  @apply text-zinc-200 bg-zinc-800 rounded px-1 py-0.5 text-sm;
+}
+
+.prose pre code {
+  @apply bg-transparent p-0;
+}
+
+/* Highlight.js theme override */
+.hljs {
+  background: transparent !important;
+  color: #e4e4e7;
+}

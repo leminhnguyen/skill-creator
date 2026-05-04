@@ -1,0 +1,4 @@
+interface:
+  display_name: "Tổng hợp giá vàng SJC 7 ngày"
+  short_description: "Tìm, tổng hợp và vẽ biểu đồ giá vàng SJC 7 ngày gần nhất."
+  default_prompt: "Use $gia-vang-sjc-7ngay to tìm và tổng hợp giá vàng SJC trong 7 ngày gần nhất, xuất bảng và biểu đồ."

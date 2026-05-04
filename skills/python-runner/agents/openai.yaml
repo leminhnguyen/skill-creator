@@ -1,0 +1,3 @@
+display_name: Python Runner
+short_description: Execute Python code snippets safely
+default_prompt: Use $python-runner to run this Python code snippet
